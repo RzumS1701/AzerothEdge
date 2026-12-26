@@ -108,3 +108,32 @@ Für Preise und Updates stellt das Programm Verbindungen zu Umbral Market und Gi
 Azeroth Edge ist ein privates Community-Projekt. Die Idee entstand beim Spielen auf einem zweiten Display. Das Projekt wurde per **Vibe Coding mit ChatGPT und Codex** entwickelt. Die Funktionen und das Design wurden im Spiel ausprobiert und anhand der Erfahrungen weiter angepasst.
 
 Danke an KnuCompanion für die Vorarbeit beim Datenaustausch und an die Entwickler der unterstützten Add-ons. Lizenzhinweise zu übernommenen Komponenten liegen dem Paket bei. Azeroth Edge ist ein unabhängiges Fanprojekt ohne offizielle Verbindung zu Blizzard Entertainment oder Corsair.
+
+<!-- azeroth-edge-release:start -->
+## Aktuelle Version
+
+[Dashboard v1.5.0 · Add-on 2.4.0](https://github.com/RzumS1701/AzerothEdge/releases/tag/v1.5.0)
+
+### Neu
+
+- Umbral Market zeigt Preise im Spiel an. Unter /aedge gibt es dafür den Reiter Marktpreise mit Region, Realm-Typ und Fraktion. Shift vergleicht die geladenen Märkte.
+- Die Instanzansicht zeigt Bedarf, Gier, Passen und Würfelergebnisse auch nach dem eigenen Pass an. Für Schlachtzüge gibt es eine vergrößerte Ansicht.
+
+### Fehlerbehebungen
+
+- Beim Marktwechsel werden laufende Instanzen neu bewertet. Abgeschlossene Läufe behalten ihren gespeicherten Wert.
+
+### Verbesserungen
+
+- Mit den Schaltflächen Gold und Würfelrunden wechselt die rechte Spalte zwischen Statistik und Würfen. Neue Würfe lassen die gewählte Ansicht geöffnet.
+- Der Gruppenchat ist leichter lesbar. Klassenfarben, hervorgehobene Warnungen und längere Nachrichten helfen beim schnellen Überblick.
+- Die Kartendiagnose im Einstellungsmenü unterscheidet fehlende Positionsdaten, Störungen des Turbo-Balkens und Verzögerungen im Dashboard.
+
+### Installation
+
+Für die Erstinstallation AzerothEdge-Setup.exe verwenden. Bestehende Installationen über Einstellungen → Updates aktualisieren. WoW für das Add-on-Update schließen.
+
+Für Preise im Spiel zuerst das Dashboard starten und die Marktdaten laden lassen. Nach der ersten Einrichtung WoW neu starten. Später übernimmt /reload die neuen Preise.
+
+Data by [Umbral Market](https://umbralmarket.com/forever)
+<!-- azeroth-edge-release:end -->
