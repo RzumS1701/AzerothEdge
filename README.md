@@ -112,22 +112,15 @@ Danke an KnuCompanion für die Vorarbeit beim Datenaustausch und an die Entwickl
 <!-- azeroth-edge-release:start -->
 ## Aktuelle Version
 
-[Dashboard v1.5.1 · Add-on 2.4.3](https://github.com/RzumS1701/AzerothEdge/releases/tag/v1.5.1)
+[Dashboard v1.6.0 · Add-on 2.5.0](https://github.com/RzumS1701/AzerothEdge/releases/tag/v1.6.0)
 
-### Fehlerbehebungen
+### Neu
 
-- Umbral Market zeigt Stückpreise, regionale Verkaufspreise, Stapelwerte und Marktvergleiche mit Gold-, Silber- und Kupfermünzen an. Der Preisstand ist dezenter und zeigt bei heutigen Daten die Uhrzeit mit dem Hinweis „Heute“.
-- Die Marktpreise im Tooltip verwenden dieselben Münzabstände und führenden Nullen wie Auctionator. Der Preisstand ist kompakter.
-- In Scholomance bleibt der Positionspfeil an Raumübergängen sichtbar. Die automatische Etagenwahl berücksichtigt überlappende Räume, Treppen und die Höhe.
-
-### Verbesserungen
-
-- Der Updater installiert kompatible Add-on-Updates bei laufendem WoW. Danach genügt /reload im Spiel. Bei geänderten Ladeinformationen oder einer neuen Interface-Version wartet er weiterhin auf das Spielende.
-- Umbral Market zeigt ab 30 % unter dem regionalen Durchschnitt einen grünen Hinweis. Der Preisstand zeigt das Alter der Daten, die Überschrift ist kräftiger und die Region dezenter.
+- Der neue BiS-Reiter zeigt die Top 3 oder Top 5 je Ausrüstungsplatz aus den lokalen T1-Listen von BiS-Tooltip. Ziele werden pro Charakter und Spezialisierung gespeichert. Passende Beute und Würfe werden auf dem Display hervorgehoben. ForeverLootPlanner ergänzt Fundorte und zugehörige Tauschmarken.
 
 ### Installation
 
-Für die Erstinstallation AzerothEdge-Setup.exe verwenden. Bestehende Installationen über Einstellungen → Updates aktualisieren. WoW für das Add-on-Update schließen.
+Für die Erstinstallation AzerothEdge-Setup.exe verwenden. Bestehende Installationen über Einstellungen → Update aktualisieren. Dashboard danach neu öffnen. Bei kompatiblen Add-on-Updates genügt /reload, andernfalls den Hinweis des Updaters beachten.
 
 Für Preise im Spiel zuerst das Dashboard starten und die Marktdaten laden lassen. Nach der ersten Einrichtung WoW neu starten. Später übernimmt /reload die neuen Preise.
 
