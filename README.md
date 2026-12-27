@@ -112,11 +112,11 @@ Danke an KnuCompanion für die Vorarbeit beim Datenaustausch und an die Entwickl
 <!-- azeroth-edge-release:start -->
 ## Aktuelle Version
 
-[Dashboard v1.6.0 · Add-on 2.5.0](https://github.com/RzumS1701/AzerothEdge/releases/tag/v1.6.0)
+[Dashboard v1.10.0 · Add-on 2.8.0](https://github.com/RzumS1701/AzerothEdge/releases/tag/v1.10.0)
 
 ### Neu
 
-- Der neue BiS-Reiter zeigt die Top 3 oder Top 5 je Ausrüstungsplatz aus den lokalen T1-Listen von BiS-Tooltip. Ziele werden pro Charakter und Spezialisierung gespeichert. Passende Beute und Würfe werden auf dem Display hervorgehoben. ForeverLootPlanner ergänzt Fundorte und zugehörige Tauschmarken.
+- WoW-Add-on · Neues Menü mit neun Bereichen und separaten Schaltern für Tooltips, BiS, Verwertung und Preiswarnungen. | WoW-Add-on · Instanzmeldungen und Datenübertragung einzeln steuern oder die Übertragung pausieren. | Einstellungen über /aedge oder den Minikartenknopf öffnen.
 
 ### Installation
 
