@@ -112,11 +112,11 @@ Danke an KnuCompanion für die Vorarbeit beim Datenaustausch und an die Entwickl
 <!-- azeroth-edge-release:start -->
 ## Aktuelle Version
 
-[Dashboard v1.10.0 · Add-on 2.8.0](https://github.com/RzumS1701/AzerothEdge/releases/tag/v1.10.0)
+[Dashboard v1.15.2 · Add-on 2.11.0](https://github.com/RzumS1701/AzerothEdge/releases/tag/v1.15.2)
 
-### Neu
+### Fehlerbehebungen
 
-- WoW-Add-on · Neues Menü mit neun Bereichen und separaten Schaltern für Tooltips, BiS, Verwertung und Preiswarnungen. | WoW-Add-on · Instanzmeldungen und Datenübertragung einzeln steuern oder die Übertragung pausieren. | Einstellungen über /aedge oder den Minikartenknopf öffnen.
+- Dashboard · Die Karte erkennt jetzt auch Shen'dralas, Hyjal, die Insel Zephras und die Darkspear-Inseln. Gebietsgrenzen für Kalimdor und die Östlichen Königreiche sind direkt im Dashboard enthalten.
 
 ### Installation
 
