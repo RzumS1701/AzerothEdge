@@ -112,11 +112,11 @@ Danke an KnuCompanion für die Vorarbeit beim Datenaustausch und an die Entwickl
 <!-- azeroth-edge-release:start -->
 ## Aktuelle Version
 
-[Dashboard v1.15.2 · Add-on 2.11.0](https://github.com/RzumS1701/AzerothEdge/releases/tag/v1.15.2)
+[Dashboard v1.16.0 · Add-on 2.11.0](https://github.com/RzumS1701/AzerothEdge/releases/tag/v1.16.0)
 
-### Fehlerbehebungen
+### Neu
 
-- Dashboard · Die Karte erkennt jetzt auch Shen'dralas, Hyjal, die Insel Zephras und die Darkspear-Inseln. Gebietsgrenzen für Kalimdor und die Östlichen Königreiche sind direkt im Dashboard enthalten.
+- Dashboard · Unter Einstellungen → Anzeige lassen sich Monitor, Fenster oder randloses Vollbild, Vordergrund und Größe wählen. Die Automatik bevorzugt das XENEON EDGE mit dem bisherigen Layout. Auf höheren Bildschirmen ergänzt sie eine Schnellübersicht mit Infokarten.
 
 ### Installation
 
